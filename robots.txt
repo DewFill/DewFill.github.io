@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+Disallow: /_frag/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /_frag/
+
+User-agent: CCBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /_frag/
+
+Sitemap: https://artemy.net/sitemap.xml

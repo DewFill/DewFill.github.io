@@ -1,0 +1,20 @@
+# Artemy Fedorchenko
+
+> Notes on backend engineering, databases, and distributed systems.
+
+A personal blog by Artemy Fedorchenko, Backend Engineer. Content is available in English and Polish. Every page has a Markdown version at the same URL with .md appended.
+
+## English
+
+- [About](https://artemy.net/about): Who writes here, what this site is, and how it is built.
+- [Privacy](https://artemy.net/privacy): What this site stores (almost nothing), how visits are counted, and which rights you have under GDPR, Russian law, and US state privacy laws.
+- [Marginalia](https://artemy.net/marginalia): short notes.
+- [Portrait of a developer: an interview for PizzaFabrika](https://artemy.net/posts/portrait-of-a-developer): An interview about how I work: where I started, what I use AI for, and the things I am learning now.
+
+## Polski
+
+- [O mnie](https://artemy.net/pl/about): Kto tu pisze, czym jest ta strona i jak jest zbudowana.
+- [Prywatność](https://artemy.net/pl/privacy): Co ta strona przechowuje (prawie nic), jak liczy odsłony i jakie prawa przysługują Ci na podstawie RODO, prawa rosyjskiego i przepisów stanowych USA.
+- [Marginalia](https://artemy.net/pl/marginalia): short notes.
+- [Portret dewelopera: wywiad dla PizzaFabrika](https://artemy.net/pl/posts/portrait-of-a-developer): Wywiad o tym, jak pracuję: od czego zaczynałem, do czego używam AI i czego uczę się teraz.
+
