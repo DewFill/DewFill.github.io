@@ -60,8 +60,15 @@ przechowuję. Sposób przetwarzania tych danych przez GitHub opisuje GitHub
 Privacy Statement pod adresem
 https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
 
+Cloudflare, Inc. (Stany Zjednoczone) stoi przed GitHub Pages jako reverse proxy
+i CDN. Przetwarza adresy IP, metadane żądań i dane TLS, aby dostarczać stronę i
+chronić ją przed nadużyciami. Sposób przetwarzania tych danych przez Cloudflare
+opisuje Polityka prywatności Cloudflare:
+https://www.cloudflare.com/privacypolicy/
+
 Oznacza to, że podczas wczytywania strony dane techniczne mogą być przetwarzane
-poza Twoim krajem, w tym w Stanach Zjednoczonych, przez dostawcę hostingu.
+poza Twoim krajem, w tym w Stanach Zjednoczonych, przez dostawcę hostingu i
+CDN.
 
 ## E-mail
 
@@ -74,6 +81,8 @@ udostępniam jej i usuwam na żądanie. Nie dodaję Cię do żadnej listy mailin
 
 - Hosting i logi bezpieczeństwa: prawnie uzasadniony interes w utrzymaniu strony
   dostępnej i bezpiecznej (art. 6 ust. 1 lit. f RODO).
+- CDN i proxy: prawnie uzasadniony interes w szybkim dostarczaniu strony i
+  ochronie przed nadużyciami (art. 6 ust. 1 lit. f RODO).
 - Korespondencja e-mail: prawnie uzasadniony interes w udzieleniu odpowiedzi lub
   Twoja zgoda wyrażona przez napisanie wiadomości (art. 6 ust. 1 lit. a i f
   RODO).

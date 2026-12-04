@@ -57,8 +57,15 @@ access to those logs and do not store them. GitHub's own handling of this data
 is described in the GitHub Privacy Statement at
 https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
 
+Cloudflare, Inc. (United States) sits in front of GitHub Pages as a reverse
+proxy and CDN. It processes IP addresses, request metadata, and TLS details to
+deliver the site and protect it from abuse. Cloudflare's handling of this data
+is described in the Cloudflare Privacy Policy at
+https://www.cloudflare.com/privacypolicy/
+
 This means that when you load a page, technical data may be processed outside
-your country, including in the United States, by the hosting provider.
+your country, including in the United States, by the hosting provider and the
+CDN.
 
 ## Email
 
@@ -71,6 +78,8 @@ share it, and delete it on request. I do not add you to any mailing list.
 
 - Hosting and security logs: legitimate interests in keeping the site available
   and secure (GDPR Art. 6(1)(f)).
+- CDN and proxy: legitimate interests in delivering the site quickly and
+  protecting it from abuse (GDPR Art. 6(1)(f)).
 - Email correspondence: legitimate interests in answering you, or your consent
   expressed by writing (GDPR Art. 6(1)(a) and (f)).
 - Analytics: legitimate interests in understanding which pages are read
