@@ -16,8 +16,8 @@ Administratorem danych jest Artemy Fedorchenko, autor tej strony. Kontakt:
 
 ## Czego ta strona nie robi
 
-- Nie ustawia plików cookie.
-- Nie uruchamia reklam ani skryptów śledzących. Cloudflare Web Analytics liczy odsłony bez plików cookie i bez localStorage.
+- Nie ustawia plików cookie do analityki, reklam ani preferencji.
+- Nie uruchamia reklam. Cloudflare Web Analytics liczy odsłony bez plików cookie i bez localStorage.
 - Nie ma kont, komentarzy ani formularzy kontaktowych.
 - Nie sprzedaje, nie wynajmuje i nie udostępnia danych osobowych — nigdy tego
   nie robiła.
@@ -32,7 +32,9 @@ zapisuje niczego, więc nie ma na co wyrażać zgody i baner się nie pojawia.
 Strona pamięta jedno ustawienie: jasny lub ciemny motyw. Jest ono zapisane w
 localStorage przeglądarki pod kluczem **theme**. Nigdy nie opuszcza Twojego
 urządzenia, nie mam do niego wglądu, a wyczyszczenie danych witryny je usuwa.
-Tag analityczny również niczego tam nie zapisuje.
+Cloudflare może ustawić krótkotrwały plik cookie bezpieczeństwa, jeśli
+zakwestionuje żądanie; jest on ściśle konieczny i nie służy analityce ani
+reklamie. Tag analityczny również niczego tam nie zapisuje.
 
 ## Analityka
 

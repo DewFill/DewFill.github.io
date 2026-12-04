@@ -15,8 +15,8 @@ The data controller is Artemy Fedorchenko, the author of this site. Contact:
 
 ## What this site does not do
 
-- It sets no cookies.
-- It runs no advertising or tracking scripts. Cloudflare Web Analytics counts pageviews without cookies and without local storage.
+- It sets no analytics, advertising, or preference cookies.
+- It runs no advertising scripts. Cloudflare Web Analytics counts pageviews without cookies and without local storage.
 - It has no accounts, comments, or contact forms.
 - It does not sell, rent, or share personal information, and it never has.
 - It does not use personal information for cross-context behavioral
@@ -30,8 +30,10 @@ banner is shown.
 
 The site remembers one preference: the light or dark theme. It is kept in your
 browser's localStorage under the key **theme**. It never leaves your device, I
-cannot read it, and clearing site data removes it. The analytics tag stores
-nothing there either.
+cannot read it, and clearing site data removes it. Cloudflare may set a
+short-lived security cookie if it challenges a request; that cookie is strictly
+necessary and is not used for analytics or advertising. The analytics tag
+stores nothing there either.
 
 ## Analytics
 
