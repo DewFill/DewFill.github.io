@@ -881,18 +881,6 @@
     }
   }
 
-  function decodeCfEmail(hex) {
-    if (!hex) return "";
-    var bytes = hex.match(/.{2}/g) || [];
-    if (bytes.length < 2) return "";
-    var key = parseInt(bytes[0], 16);
-    var out = "";
-    for (var i = bytes.length - 1; i >= 1; i--) {
-      out += String.fromCharCode(parseInt(bytes[i], 16) ^ key);
-    }
-    return out;
-  }
-
   function onDocumentClick(event) {
     if (event.defaultPrevented) return;
     if (event.button !== 0) return;
