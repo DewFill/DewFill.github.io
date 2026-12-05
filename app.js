@@ -710,6 +710,7 @@
       var url = new URL(link.href, window.location.href);
       if (url.origin !== window.location.origin) continue;
       if (url.protocol !== "http:" && url.protocol !== "https:") continue;
+      if (url.pathname.indexOf("/cdn-cgi/") === 0) continue;
       if (url.pathname === window.location.pathname && url.search === window.location.search) continue;
 
       var fragment = fragmentURL(url.href);
@@ -743,6 +744,7 @@
 
     var url = new URL(link.href, window.location.href);
     if (url.origin !== window.location.origin) return;
+    if (url.pathname.indexOf("/cdn-cgi/") === 0) return;
 
     var fragment = fragmentURL(url.href);
     if (fragment) prefetch(fragment);
@@ -895,6 +897,7 @@
     var next = new URL(link.href, window.location.href);
     if (next.origin !== window.location.origin) return;
     if (next.protocol !== "http:" && next.protocol !== "https:") return;
+    if (next.pathname.indexOf("/cdn-cgi/") === 0) return;
     if (next.hash && next.pathname === window.location.pathname && next.search === window.location.search) return;
 
     if (next.pathname === window.location.pathname && next.search === window.location.search) {
