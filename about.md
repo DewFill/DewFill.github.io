@@ -8,6 +8,4 @@ This site is deliberately boring: Markdown files in a Git repository, a small
 Go program that turns them into HTML, and GitHub Pages serving the result, with Cloudflare in front.
 No database, no comments, no newsletter.
 
-Publisher and editor of this site: Artemy Fedorchenko.
-
 If you want to reply to something, email me at **me@artemy.net**.
