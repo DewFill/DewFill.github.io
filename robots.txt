@@ -4,7 +4,23 @@ User-agent: *
 Allow: /
 Disallow: /_frag/
 
+User-agent: Googlebot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /_frag/
+
 User-agent: GPTBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: ChatGPT-User
 Allow: /
 Disallow: /_frag/
 
@@ -12,11 +28,27 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /_frag/
 
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /_frag/
+
 User-agent: PerplexityBot
 Allow: /
 Disallow: /_frag/
 
-User-agent: Google-Extended
+User-agent: Perplexity-User
+Allow: /
+Disallow: /_frag/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Applebot
 Allow: /
 Disallow: /_frag/
 
@@ -24,7 +56,99 @@ User-agent: CCBot
 Allow: /
 Disallow: /_frag/
 
-User-agent: Bingbot
+User-agent: Bytespider
+Allow: /
+Disallow: /_frag/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /_frag/
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+Disallow: /_frag/
+
+User-agent: PetalBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Timpibot
+Allow: /
+Disallow: /_frag/
+
+User-agent: archive.org_bot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Baidu
+Allow: /
+Disallow: /_frag/
+
+User-agent: TikTokSpider
+Allow: /
+Disallow: /_frag/
+
+User-agent: GrokBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: ManusBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /_frag/
+
+User-agent: Google-CloudVertexBot
+Allow: /
+Disallow: /_frag/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /_frag/
+
+User-agent: Muse
+Allow: /
+Disallow: /_frag/
+
+User-agent: ProRataInc
+Allow: /
+Disallow: /_frag/
+
+User-agent: Novellum
+Allow: /
+Disallow: /_frag/
+
+User-agent: AnchorBrowser
+Allow: /
+Disallow: /_frag/
+
+User-agent: Arquivo
+Allow: /
+Disallow: /_frag/
+
+User-agent: CloudflareCrawler
+Allow: /
+Disallow: /_frag/
+
+User-agent: Epochal-Search
+Allow: /
+Disallow: /_frag/
+
+User-agent: Epochal-User
+Allow: /
+Disallow: /_frag/
+
+User-agent: TerracottaBot
 Allow: /
 Disallow: /_frag/
 
